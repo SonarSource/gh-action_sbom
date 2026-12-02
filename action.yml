@@ -69,7 +69,7 @@ runs:
         fi
         echo "enabled=$enabled" >> "$GITHUB_OUTPUT"
         echo "tag=$tag" >> "$GITHUB_OUTPUT"
-    - uses: anchore/sbom-action@28d71544de8eaf1b958d335707167c5f783590ad # v0.22.2
+    - uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
       with:
         image: ${{ inputs.image }}
         artifact-name: ${{ inputs.filename }}
